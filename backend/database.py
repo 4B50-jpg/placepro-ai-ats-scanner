@@ -9,7 +9,10 @@ import os
 from typing import List, Dict, Any, Optional
 from datetime import datetime
 
-DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "placepro.db")
+if os.environ.get("VERCEL"):
+    DB_PATH = "/tmp/placepro.db"
+else:
+    DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "placepro.db")
 
 
 def get_connection():
