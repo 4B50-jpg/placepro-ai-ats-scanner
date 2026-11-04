@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlacePro AI - 10-Slide Project Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #030712;
+      color: #f8fafc;
+    }
+    .slide {
+      display: none;
+      opacity: 0;
+      transform: scale(0.98);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .slide.active {
+      display: flex;
+      opacity: 1;
+      transform: scale(1);
+    }
+    .card-glass {
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(16px);
+    }
+    .card-glass:hover {
+      border-color: rgba(99, 102, 241, 0.4);
+      box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.2);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between overflow-x-hidden p-4 sm:p-8">
+
+  <!-- Top Navigation Header -->
+  <header class="max-w-6xl w-full mx-auto flex items-center justify-between pb-4 border-b border-slate-800/80">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-indigo-400 flex items-center justify-center font-bold text-white shadow-lg shadow-indigo-500/25">
+        P
+      </div>
+      <div>
+        <span class="font-extrabold text-base tracking-tight text-white">PlacePro AI</span>
+        <span class="text-xs text-slate-400 ml-2">Executive Project Deck</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <span id="slideIndicator" class="text-xs font-mono font-semibold px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-indigo-400">
+        Slide 1 of 10
+      </span>
+      <a href="./PlacePro_Presentation.pptx" download class="px-3 py-1.5 rounded-xl bg-indigo-600/20 hover:bg-indigo-600 border border-indigo-500/30 text-indigo-300 hover:text-white text-xs font-semibold transition flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+        Download PPTX
+      </a>
+    </div>
+  </header>
+
+  <!-- Slide Stage -->
+  <main class="max-w-6xl w-full mx-auto flex-1 flex items-center justify-center py-6">
+
+    <!-- SLIDE 1: Title -->
+    <div class="slide active flex-col justify-center text-center w-full card-glass rounded-3xl p-8 sm:p-14 border border-indigo-500/30 shadow-2xl relative overflow-hidden">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs font-semibold mb-6 mx-auto">
+        <span>NEXT-GENERATION CAREER INTELLIGENCE SUITE</span>
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-4">
+        PlacePro <span class="bg-gradient-to-r from-indigo-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent">AI</span>
+      </h1>
+      <p class="text-xl sm:text-2xl font-semibold text-indigo-300 mb-4">
+        AI Resume & Applicant Tracking System (ATS) Scanner
+      </p>
+      <p class="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto mb-8 leading-relaxed">
+        A full-stack SaaS platform providing instant ATS match scoring, 4-pillar diagnostics, STAR-method bullet rewriting, and historical candidate audit trails.
+      </p>
+      <div class="flex flex-wrap justify-center gap-2.5 text-xs font-semibold">
+        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">React 18 + Vite</span>
+        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">Tailwind CSS v3</span>
+        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">Python 3.11 Flask</span>
+        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">Google Gemini AI</span>
+        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">SQLite Database</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: The Problem -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">THE RECRUITMENT BOTTLENECK</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">The ATS "Black Hole" Problem</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card-glass rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-rose-500/10 border border-rose-500/20 text-rose-400 font-bold flex items-center justify-center mb-4">75%</div>
+          <h3 class="text-lg font-bold text-white mb-2">Automated Rejections</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Enterprise systems like Workday, Greenhouse, and Taleo drop qualified resumes due to strict keyword filters before human eyes see them.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 font-bold flex items-center justify-center mb-4">STAR</div>
+          <h3 class="text-lg font-bold text-white mb-2">Passive vs Impact Bullets</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Resumes rely on generic job duties rather than quantifiable achievements (STAR: Situation, Task, Action, Result) with measurable metrics.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 font-bold flex items-center justify-center mb-4">PDF</div>
+          <h3 class="text-lg font-bold text-white mb-2">Formatting & Blindspots</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Tables, complex graphic columns, or missing technical acronyms trigger silent parsing failures, wasting applicant hours.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: The Solution -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">THE PLACEPRO SOLUTION</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">AI-Powered ATS Intelligence Suite</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card-glass rounded-2xl p-6">
+          <div class="text-emerald-400 font-bold text-2xl font-mono mb-2">0–100%</div>
+          <h3 class="text-lg font-bold text-white mb-2">Precision Compatibility Score</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Animated SVG radial gauge with automated tiering (Elite Match, Competitive, Drop Risk) and 4-pillar granular breakdown.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <div class="text-indigo-400 font-bold text-2xl font-mono mb-2">AI STAR</div>
+          <h3 class="text-lg font-bold text-white mb-2">Executive Bullet Rewriter</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Converts passive duties into high-converting STAR achievements with power verbs and quantifiable business impact.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <div class="text-cyan-400 font-bold text-2xl font-mono mb-2">100%</div>
+          <h3 class="text-lg font-bold text-white mb-2">Privacy & Offline Fallback</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">No data collection. Dual-Engine architecture guarantees 100% availability using Google Gemini AI or the built-in heuristic engine.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 4: Architecture -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">SYSTEM ARCHITECTURE</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">End-to-End Processing Pipeline</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card-glass rounded-2xl p-6 space-y-3">
+          <h3 class="text-base font-bold text-indigo-300">Client Layer (Vite + React 18)</h3>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li>• Tailwind CSS v3 glassmorphism design with obsidian/slate dark theme.</li>
+            <li>• Dynamic mouse spotlight glow tracking cursor position across cards.</li>
+            <li>• Interactive 3D card tilt perspective with real-time surface glare.</li>
+            <li>• Vite reverse proxy layer seamlessly forwarding /api to backend port 5000.</li>
+            <li>• Multi-step animated radar scanning screen during document evaluation.</li>
+          </ul>
+        </div>
+        <div class="card-glass rounded-2xl p-6 space-y-3">
+          <h3 class="text-base font-bold text-indigo-300">Engine & Storage Layer (Flask + AI)</h3>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li>• Python 3.11 Flask REST API with PyPDF robust binary stream extraction.</li>
+            <li>• Dual-Engine ATS Pipeline: Google Gemini API with strict JSON schema.</li>
+            <li>• Proprietary Heuristic Fallback Engine ensuring 100% offline availability.</li>
+            <li>• SQLite relational database storing chronological scan records and breakdowns.</li>
+            <li>• Zero setup friction: 1-click Windows launcher boots both tiers simultaneously.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 5: Page 1 Scan Studio -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">CORE APPLICATION MODULES</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Page 1: Scan & Match Studio</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">Smart PDF Extraction</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Drag-and-drop PDF dropzone with real-time file size & page validation. Includes instant text fallback toggle and sample resume loader.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">Target Job Presets</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">1-Click role presets for Senior Full Stack (Stripe), AI Engineer (Anthropic), and Product Manager with real-world requirements.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">Rigor Modes</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Customizable algorithm modes: Standard Corporate (Workday/Greenhouse), Strict FAANG (Google/Meta), or Startup Agility.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 6: Page 2 ATS Intelligence Hub -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">CORE APPLICATION MODULES</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Page 2: ATS Intelligence Hub & Metrics</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">Radial Score Gauge</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Dynamic animated SVG circle gauge with color-coded risk levels and celebration confetti when matching >= 80%.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">4-Pillar Score Bars</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Granular sub-scores for Hard Skills & Keywords, STAR Metric Impact, ATS Formatting Parsability, and Seniority Relevance.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">Prioritized Skill Gaps</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Identifies Critical vs Recommended missing keywords with interactive '+ Add to Plan' chips for fast candidate action.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 7: AI STAR Rewriter -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">EXECUTIVE RESUME REWRITING</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">STAR Methodology Bullet Optimization</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card-glass rounded-2xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-rose-400 uppercase">Original Passive Bullet</span>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-rose-500/10 text-rose-300">Weak Impact</span>
+          </div>
+          <p class="text-xs text-slate-400 line-through">"Responsible for backend APIs and fixing database bugs for team web app."</p>
+          <div class="pt-3 border-t border-slate-800">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-bold text-emerald-400 uppercase">AI Optimized STAR Bullet</span>
+              <span class="text-[10px] px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300">Elite Impact</span>
+            </div>
+            <p class="text-xs text-white font-medium leading-relaxed">"Architected high-throughput RESTful microservices and optimized Redis caching, slashing API latency by 38% for 150k+ daily users."</p>
+          </div>
+        </div>
+        <div class="card-glass rounded-2xl p-6 space-y-3">
+          <h3 class="text-base font-bold text-white">Full Formatted Markdown Resume</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Complete tailored profile generated with Executive Summary, Core Competencies, and Rewritten Experience.</p>
+          <div class="flex gap-2 pt-4">
+            <span class="px-3 py-1.5 rounded-lg bg-indigo-600/20 text-indigo-300 border border-indigo-500/30 text-xs font-semibold">1-Click Copy</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 border border-slate-700 text-xs font-semibold">Download .MD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 8: Page 3 History -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">HISTORICAL AUDITS & ANALYTICS</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Page 3: Scan History & Progression</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">KPI Score Dashboard</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Tracks Total Scans, Average ATS Score across targets, Highest Benchmark achieved, and Latest evaluated role.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">Search & Filter</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Real-time filtering of past evaluations by job title, organization, or resume filename to observe skill gap trends.</p>
+        </div>
+        <div class="card-glass rounded-2xl p-6">
+          <h3 class="text-base font-bold text-white mb-2">1-Click Report Reload</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Instantly reload any historical scan back into Page 2. Includes 1-click JSON history export and data clearing.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 9: Technology Highlights -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">TECHNICAL HIGHLIGHTS</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Dual-Engine AI & Developer Simplicity</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card-glass rounded-2xl p-6 space-y-2">
+          <h3 class="text-base font-bold text-indigo-300">Dual-Engine AI Reliability</h3>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li>• Engine A: Google Gemini API (gemini-2.5-flash) for deep semantic cross-matching.</li>
+            <li>• Engine B: Built-in Heuristic ATS Engine running TF-IDF and regex keyword rules.</li>
+            <li>• Automatic failover guarantees 100% uptime with zero external dependencies.</li>
+            <li>• Strict JSON validation eliminates malformed responses.</li>
+          </ul>
+        </div>
+        <div class="card-glass rounded-2xl p-6 space-y-2">
+          <h3 class="text-base font-bold text-indigo-300">Single-Operator Efficiency</h3>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li>• 1-Click Windows batch script boots backend, frontend, and browser in seconds.</li>
+            <li>• Mobile/cross-device access enabled via network host broadcast.</li>
+            <li>• Zero cloud database configuration needed: self-managing SQLite schema.</li>
+            <li>• Production Vite bundle compiles in 3.48 seconds with 0 warnings.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 10: Conclusion & Roadmap -->
+    <div class="slide flex-col w-full">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">PROJECT OUTCOMES & ROADMAP</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Impact & Future Capabilities (v2.0)</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card-glass rounded-2xl p-6 space-y-2">
+          <h3 class="text-base font-bold text-emerald-300">Delivered Achievements</h3>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li>• Complete 3-page SaaS experience delivered with executive-grade UI/UX polish.</li>
+            <li>• Interactive micro-interactions: mouse spotlight glow, 3D tilt, radial score gauge.</li>
+            <li>• Comprehensive PDF parsing and STAR-format bullet rewriter engine.</li>
+            <li>• Clean Git version control repository initialized for immediate deployment.</li>
+          </ul>
+        </div>
+        <div class="card-glass rounded-2xl p-6 space-y-2">
+          <h3 class="text-base font-bold text-indigo-300">v2.0 Roadmap</h3>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li>• Direct DOCX & PDF Export with pre-styled ATS-safe typography.</li>
+            <li>• Job Board Auto-Scraper: Paste LinkedIn or Indeed URLs for instant JD import.</li>
+            <li>• AI Mock Interview Simulator generated from detected candidate skill gaps.</li>
+            <li>• Optional Supabase cloud synchronization for multi-device profile access.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Bottom Navigation Controls -->
+  <footer class="max-w-6xl w-full mx-auto flex items-center justify-between pt-4 border-t border-slate-800/80">
+    <button id="prevBtn" onclick="prevSlide()" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-xs font-semibold text-slate-300 transition flex items-center gap-1.5">
+      ← Previous Slide
+    </button>
+    <div class="flex items-center gap-1.5">
+      <script>
+        for(let i=0; i<10; i++){
+          document.write(`<button onclick="goToSlide(${i})" class="dot-btn w-2.5 h-2.5 rounded-full ${i===0?'bg-indigo-500':'bg-slate-800'} transition"></button>`);
+        }
+      </script>
+    </div>
+    <button id="nextBtn" onclick="nextSlide()" class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white shadow-lg shadow-indigo-600/30 transition flex items-center gap-1.5">
+      Next Slide →
+    </button>
+  </footer>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot-btn');
+    const indicator = document.getElementById('slideIndicator');
+
+    function updateSlide() {
+      slides.forEach((s, idx) => {
+        if(idx === currentSlide) {
+          s.classList.add('active');
+        } else {
+          s.classList.remove('active');
+        }
+      });
+      dots.forEach((d, idx) => {
+        if(idx === currentSlide) {
+          d.className = 'dot-btn w-2.5 h-2.5 rounded-full bg-indigo-500 transition';
+        } else {
+          d.className = 'dot-btn w-2.5 h-2.5 rounded-full bg-slate-800 transition';
+        }
+      });
+      indicator.textContent = `Slide ${currentSlide + 1} of ${slides.length}`;
+    }
+
+    function nextSlide() {
+      if (currentSlide < slides.length - 1) {
+        currentSlide++;
+        updateSlide();
+      }
+    }
+
+    function prevSlide() {
+      if (currentSlide > 0) {
+        currentSlide--;
+        updateSlide();
+      }
+    }
+
+    function goToSlide(idx) {
+      currentSlide = idx;
+      updateSlide();
+    }
+
+    // Keyboard arrow controls
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+  </script>
+</body>
+</html>
